@@ -1,0 +1,157 @@
+:root {
+    --red: #EA5454;
+    --cyan: #44D3D2;
+    --blue: #549EF2;
+    --orange: #FCAE4A;
+    --grey-500: #4D4F62;
+    --grey-400: #6A7178;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.preset-1 {
+    font-size: 36px;
+    line-height: 140%;
+    letter-spacing: 0.25px;
+    font-weight: 600;
+}
+
+.preset-2 {
+    font-size: 36px;
+    line-height: 140%;
+    letter-spacing: 0.25px;
+    font-weight: 200;
+}
+
+.preset-3 {
+    font-size: 20px;
+    line-height: 135%;
+    letter-spacing: 0px;
+    font-weight: 600;
+}
+
+.preset-4 {
+    font-size: 15px;
+    line-height: 140%;
+    letter-spacing: 0px;
+    font-weight: 400;
+}
+
+.preset-5 {
+    font-size: 13px;
+    line-height: 160%;
+    letter-spacing: 0px;
+    font-weight: 400;
+}
+
+header .container {
+    margin: 102px auto 74px;
+    text-align: center;
+    width: 540px;
+    color: var(--grey-500);
+}
+
+header .container>p {
+    margin-top: 16px;
+}
+
+main .container {
+    display: flex;
+    flex-direction: row;
+    gap: 32px;
+    justify-content: center;
+    align-items: center;
+    color: var(--grey-500);
+}
+
+.card {
+    padding: 32px;
+    border-radius: 8px;
+    width: 350px;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    box-shadow: 0 15px 30px -11px #83A6D2;
+    border-top-width: 4px;
+    border-top-style: solid;
+    -webkit-border-radius: 8px;
+    -moz-border-radius: 8px;
+    -ms-border-radius: 8px;
+    -o-border-radius: 8px;
+}
+
+.card.supervisor {
+    border-top-color: var(--cyan);
+}
+
+.card.team-builder {
+    border-top-color: var(--red);
+}
+
+.card.karma {
+    border-top-color: var(--orange);
+}
+
+.card.calculator {
+    border-top-color: var(--blue);
+}
+
+.card .text div {
+    margin-bottom: 6px;
+}
+
+.card .text p {
+    color: var(--grey-400);
+}
+
+.card img {
+    align-self: flex-end;
+    justify-self: flex-end;
+}
+
+.box {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+@media (max-width: 768px) {
+    header .container {
+        margin: 80px auto 74px;
+    }
+
+    .card {
+        width: 314px;
+    }
+
+    .box {
+        flex-direction: row;
+    }
+
+    main .container {
+        flex-direction: column;
+        margin-bottom: 80px;
+    }
+}
+
+@media (max-width: 375px) {
+    header .container {
+        margin: 56px auto 60px;
+        width: 316px;
+    }
+
+    .box {
+        flex-direction: column;
+    }
+
+    main .container {
+        flex-direction: column;
+        margin-bottom: 46px;
+    }
+}
